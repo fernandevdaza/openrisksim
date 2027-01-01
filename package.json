@@ -22,14 +22,14 @@
     "build:site": "pnpm --filter @openrisksim/web build && pnpm --filter @openrisksim/docs build && rm -rf apps/web/dist/docs && cp -r docs/.vitepress/dist apps/web/dist/docs"
   },
   "devDependencies": {
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "@fontsource-variable/newsreader": "^5.3.0",
-    "@types/node": "^22.10.0",
-    "prettier": "^3.4.0",
-    "puppeteer-core": "^25.12.0",
-    "typescript": "^5.7.0",
-    "vitest": "^3.0.0"
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@fontsource-variable/newsreader": "^6.0.2",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "repository": {
     "type": "git",
